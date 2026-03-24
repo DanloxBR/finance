@@ -16,10 +16,3 @@ Organizar informações financeiras
 
 Praticar arquitetura limpa e boas práticas
 
-🛠️ Tecnologias Utilizadas
-
-Java
-
-(Adicione aqui: Spring Boot, MySQL, React, etc. se estiver usando)
-
-Git & GitHub
